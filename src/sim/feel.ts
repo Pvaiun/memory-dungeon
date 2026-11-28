@@ -157,7 +157,7 @@ export function sheet(c: Content, packs: number): string {
   const classes = c.pack.classes.map((x) => `${x.name} (${x.text})`).join("; ");
   return `# Feel check: the reader's sheet
 
-You're reading ${packs} fight logs from a party-based dungeon crawler with automatic combat. The player builds a party, sends it in and watches; between fights they pick a perk. Enemy stats are hidden, as in classic Dragon Quest: the player only sees names, a few descriptive words, and what happens. You see exactly what the player sees. Nothing else is known about how the game works, so don't assume rules you can't see.
+You're reading ${packs} fight logs from a party-based dungeon crawler with automatic combat. The player builds a party, sends it in and watches; between fights they pick a perk. The player can read each enemy's stats, passives and actions before a fight; these logs leave those out, so you see names, a few descriptive words, and what happens. Nothing else is known about how the game works, so don't assume rules you can't see.
 
 The classes a player can build from: ${classes}.
 

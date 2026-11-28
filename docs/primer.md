@@ -10,7 +10,7 @@ The least you need to know to work on the game. Read it first. Everything else i
 
 ## How it plays
 
-- **Preparation is the game.** There's no control during fights. The player chooses who fights, what each one wears, where each one sits and the order of their abilities, then watches. Enemy stats are hidden: the player learns by watching, from fights told mostly in text and numbers, in the style of Game Boy-era JRPGs.
+- **Preparation is the game.** There's no control during fights. The player chooses who fights, what each one wears, where each one sits and the order of their abilities, then watches. The player can read every enemy's stats, passives and actions before a fight and in the bestiary, and learns the rest by watching, from fights told mostly in text and numbers, in the style of Game Boy-era JRPGs.
 - **A rogue run** is three acts, each a map of 12 floors on Slay the Spire's structure. The rooms are fights, elites, events, shops, chests and campfires, with a boss at the top, shown from the start.
   - **The party** is three units around a leader, with a bench at camp that grows from two seats to four.
   - **What carries:** HP, MP, knockouts and ability cooldowns carry from fight to fight; statuses don't.
