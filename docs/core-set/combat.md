@@ -18,7 +18,7 @@ The director's standing direction on this page's subject. Direction is guidance,
 
 ## The game
 
-A party-based dungeon crawler in the style of classic JRPGs, with fully automatic combat. Preparation is the game: the player chooses which units to bring, what each one wears and where each one sits, then watches. When a party loses, the player works out why from what they saw and tries another build. Enemy stats are hidden, and fights are shown mostly as text and numbers.
+A party-based dungeon crawler in the style of classic JRPGs, with fully automatic combat. Preparation is the game: the player chooses which units to bring, what each one wears and where each one sits, then watches. When a party loses, the player works out why from what they saw and tries another build. Fights are shown mostly as text and numbers.
 
 ### Units and classes
 
@@ -167,7 +167,7 @@ HP, MP, MP regeneration, Attack, Defense, Crit chance and Aggro. The three speed
 
 ### What players see
 
-Only a few statuses show as icons on a unit; everything else is behind the scenes. The statuses a player meets should be few and easy to recognise. Enemy stats are hidden.
+Only a few statuses show as icons on a unit; everything else is behind the scenes. The statuses a player meets should be few and easy to recognise. An enemy's stats, passives and actions can be read before a fight and in the bestiary; its MP, MP regeneration, Crit chance and Aggro don't show.
 
 ## Floors and caps
 
